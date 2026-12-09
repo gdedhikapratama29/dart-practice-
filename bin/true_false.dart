@@ -43,9 +43,9 @@ void main() {
   // String status = nilai >= 75 ? 'Lulus' : 'Remedial';
   // print(status);
 
-  int suhu = 10000;
+  int suhu = 10;
 
-  if(suhu >= 30) {
+  if(suhu > 30) {
     print('panas');
   } else if(suhu >= 20) {
     print('sejuk');
@@ -64,8 +64,8 @@ void main() {
     print('tidak perlu membawa payung');
   }
 
-  int angka = 7;
-  String status = angka == 2 ? 'ganjil' : 'genap';
+  int angka = 4;
+  String status = angka % 2 == 0  ? 'ganjil' : 'genap';
 
   print(status);
 
