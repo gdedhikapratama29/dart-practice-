@@ -11,13 +11,28 @@ void main() {
 
   // print('$nama, $umur tahun, tinggal di $kota');
 
-  int jumlah = 19;
-  double harga = 15.6;
-  String merek = 'dikaa';
-  bool tersedia = true;
+  // int jumlah = 19;
+  // double harga = 15.6;
+  // String merek = 'dikaa';
+  // bool tersedia = true;
 
-  print(jumlah.runtimeType);
-  print(harga.runtimeType);
+  // print(jumlah.runtimeType);
+  // print(harga.runtimeType);
 
+  // var myName = 'dhika ganteng 12 2007';
+  // print(myName);
 
+  // var myName;
+  // myName = 'dhika ganteng sekali';
+  // print(myName);
+
+  // var x;
+  // x = 7;
+  // x = 'Dart is better';
+  // x = 'mokondo kamu';
+  // print(x);
+
+  var name = 'Syahrir';
+  String language = 'Dart';
+  print('Hello $name. Welcome to $language!');
 }
